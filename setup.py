@@ -7,7 +7,7 @@ with open("requirements.txt") as f:
         if line.strip() and not line.startswith("#")
     ]
 
-from rtv_box_manager import __version__ as version
+version = "0.0.1"
 
 setup(
     name="rtv_box_manager",
