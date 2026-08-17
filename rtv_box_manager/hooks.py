@@ -17,10 +17,12 @@ add_to_apps_screen = [
 ]
 
 # ---------------------------------------------------------------
-# Desk includes — loaded on every desk page
-# ---------------------------------------------------------------
-app_include_css = "/assets/rtv_box_manager/css/rtv_box_manager.css"
-app_include_js = "/assets/rtv_box_manager/js/rtv_box_manager.js"
+app_include_css = [
+    "/assets/rtv_box_manager/css/rtv_box_manager.css"
+]
+app_include_js = [
+    "/assets/rtv_box_manager/js/rtv_box_manager.js"
+]
 
 # ---------------------------------------------------------------
 # Fixtures — exported and imported with the app
