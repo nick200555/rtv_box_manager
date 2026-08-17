@@ -1,0 +1,55 @@
+{
+ "charts": [],
+ "content": "[{\"type\":\"header\",\"data\":{\"text\":\"Box Management\",\"col\":12}},{\"type\":\"spacer\",\"data\":{\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Create RTV Box\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"RTV Box List\",\"col\":4}},{\"type\":\"spacer\",\"data\":{\"col\":12}},{\"type\":\"header\",\"data\":{\"text\":\"Scanning\",\"col\":12}},{\"type\":\"spacer\",\"data\":{\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Scan RTV Box QR\",\"col\":4}}]",
+ "creation": "2026-08-17 00:00:00.000000",
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "package",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "RTV Box Manager",
+ "modified": "2026-08-17 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "RTV Box Manager",
+ "name": "RTV Box Manager",
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 999,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "format": "",
+   "icon": "package",
+   "label": "Create RTV Box",
+   "link_to": "create-rtv-box",
+   "name": "Create RTV Box",
+   "restrict_to_domain": "",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "format": "",
+   "icon": "list",
+   "label": "RTV Box List",
+   "link_to": "RTV Box",
+   "name": "RTV Box List",
+   "restrict_to_domain": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "format": "",
+   "icon": "camera",
+   "label": "Scan RTV Box QR",
+   "link_to": "scan-rtv-box-qr",
+   "name": "Scan RTV Box QR",
+   "restrict_to_domain": "",
+   "type": "Page"
+  }
+ ],
+ "title": "RTV Box Manager"
+}

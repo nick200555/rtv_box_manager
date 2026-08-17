@@ -1,0 +1,13 @@
+{
+ "creation": "2026-08-17 00:00:00.000000",
+ "doctype": "Page",
+ "module": "RTV Box Manager",
+ "name": "create-rtv-box",
+ "page_name": "create-rtv-box",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "RTV Box Manager User"}
+ ],
+ "standard": "Yes",
+ "title": "Create RTV Box"
+}
